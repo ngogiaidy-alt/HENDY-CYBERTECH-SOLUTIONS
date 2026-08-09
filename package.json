@@ -1,0 +1,13 @@
+{
+  "name": "hendy-cyber-bot",
+  "version": "1.0.0",
+  "description": "Bot Telegram Hendy Cybertech",
+  "main": "server-bot.js",
+  "scripts": {
+    "start": "node server-bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "ws": "^8.16.0"
+  }
+}
